@@ -207,6 +207,9 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Provisional)]
     case content_type = 'content-type';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case creduent = 'creduent';
+
     #[Status(URISchemeStatus::Permanent)]
     case crid = 'crid';
 
@@ -1232,6 +1235,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Provisional)]
     case udp = 'udp';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case una = 'una';
 
     #[Status(URISchemeStatus::Provisional)]
     case unreal = 'unreal';
