@@ -589,6 +589,9 @@ enum URIScheme: string {
     case matrix = 'matrix';
 
     #[Status(URISchemeStatus::Provisional)]
+    case maya = 'maya';
+
+    #[Status(URISchemeStatus::Provisional)]
     case mdoc = 'mdoc';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -881,6 +884,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Provisional)]
     case mvrps = 'mvrps';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case myceta = 'myceta';
 
     #[Status(URISchemeStatus::Permanent)]
     case news = 'news';
