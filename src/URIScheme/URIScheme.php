@@ -18,6 +18,9 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Permanent)]
     case aaas = 'aaas';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case aauth = 'aauth';
+
     #[Status(URISchemeStatus::Permanent)]
     case about = 'about';
 
@@ -589,6 +592,9 @@ enum URIScheme: string {
     case matrix = 'matrix';
 
     #[Status(URISchemeStatus::Provisional)]
+    case maya = 'maya';
+
+    #[Status(URISchemeStatus::Provisional)]
     case mdoc = 'mdoc';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -881,6 +887,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Provisional)]
     case mvrps = 'mvrps';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case myceta = 'myceta';
 
     #[Status(URISchemeStatus::Permanent)]
     case news = 'news';
@@ -1197,6 +1206,9 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Permanent)]
     case telnet = 'telnet';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case terraid = 'terraid';
+
     #[Status(URISchemeStatus::Permanent)]
     case tftp = 'tftp';
 
@@ -1292,6 +1304,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Provisional)]
     case vsls = 'vsls';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case vtx = 'vtx';
 
     #[Status(URISchemeStatus::Provisional)]
     case w3 = 'w3';
