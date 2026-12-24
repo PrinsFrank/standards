@@ -27,6 +27,7 @@ enum LanguageTagVariant: string {
     case Auvergnat = 'auvern';
     case BCI_Blissymbolics = 'bcizbl';
     case BCI_Blissymbolics_AV = 'bciav';
+    case Barese_dialect_of_Bari = 'barese';
     case Basic_English = 'basiceng';
     case Belarusian_in_Taraskievica_orthography = 'tarask';
     case Biscayan_dialect_of_Basque = 'biscayan';
