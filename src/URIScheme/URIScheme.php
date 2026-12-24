@@ -18,6 +18,9 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Permanent)]
     case aaas = 'aaas';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case aauth = 'aauth';
+
     #[Status(URISchemeStatus::Permanent)]
     case about = 'about';
 
@@ -589,6 +592,9 @@ enum URIScheme: string {
     case matrix = 'matrix';
 
     #[Status(URISchemeStatus::Provisional)]
+    case maya = 'maya';
+
+    #[Status(URISchemeStatus::Provisional)]
     case mdoc = 'mdoc';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -882,11 +888,17 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Provisional)]
     case mvrps = 'mvrps';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case myceta = 'myceta';
+
     #[Status(URISchemeStatus::Permanent)]
     case news = 'news';
 
     #[Status(URISchemeStatus::Permanent)]
     case nfs = 'nfs';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case ngao = 'ngao';
 
     #[Status(URISchemeStatus::Permanent)]
     case ni = 'ni';
@@ -1197,6 +1209,9 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Permanent)]
     case telnet = 'telnet';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case terraid = 'terraid';
+
     #[Status(URISchemeStatus::Permanent)]
     case tftp = 'tftp';
 
@@ -1294,6 +1309,9 @@ enum URIScheme: string {
     case vsls = 'vsls';
 
     #[Status(URISchemeStatus::Provisional)]
+    case vtx = 'vtx';
+
+    #[Status(URISchemeStatus::Provisional)]
     case w3 = 'w3';
 
     #[Status(URISchemeStatus::Historical)]
@@ -1339,6 +1357,12 @@ enum URIScheme: string {
     case wyciwyg = 'wyciwyg';
 
     #[Status(URISchemeStatus::Provisional)]
+    case xcobean = 'xcobean';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case xcolink = 'xcolink';
+
+    #[Status(URISchemeStatus::Provisional)]
     case xcompute = 'xcompute';
 
     #[Status(URISchemeStatus::Permanent)]
@@ -1346,6 +1370,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Permanent)]
     case xcon_userid = 'xcon-userid';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case xcoswitch = 'xcoswitch';
 
     #[Status(URISchemeStatus::Provisional)]
     case xfire = 'xfire';
