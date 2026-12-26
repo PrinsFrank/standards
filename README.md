@@ -107,6 +107,9 @@ erDiagram
     CurrencySymbol {
         class CurrencySymbol
     }
+    FloorNumberingScheme {
+        class FloorNumberingScheme
+    }
     NationalCallPrefix {
         class NationalCallPrefix
     }
@@ -158,6 +161,7 @@ erDiagram
     Country }o--o{ Currency: ""
     Country }|--o{ NationalCallPrefix: ""
     Country }|--o{ InternationalCallPrefix: ""
+    Country }|--|{ FloorNumberingScheme: ""
     Currency }|--o| CurrencySymbol: ""
     Currency }|--o| CurrencyMinorUnits: ""
     LanguageTag ||--o{ LanguageTag: ""
@@ -647,6 +651,18 @@ $currencyName->format(42.42, LanguageAlpha2::Dutch_Flemish, CountryAlpha2::Nethe
 
 
 </details>
+
+## Floor numbering schemes
+
+### At a glance
+
+```php
+use PrinsFrank\Standards\FloorNumberingScheme\FloorNumberingScheme;
+
+FloorNumberingScheme::GroundLevelIsFloor0;
+FloorNumberingScheme::GroundLevelIsFloor1;
+FloorNumberingScheme::forCountry(CountryName::Netherlands); // [FloorNumberingScheme::GroundLevelIsFloor0]
+```
 
 ## HTTP Methods
 

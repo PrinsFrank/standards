@@ -79,6 +79,12 @@ class CountryNameTest extends TestCase {
         }
     }
 
+    public function testGetFloorNumberingScheme(): void {
+        foreach (CountryName::cases() as $countryAlpha2) {
+            $countryAlpha2->getFloorNumberingSchemes();
+        }
+    }
+
     public function testGetFlagEmoji(): void {
         static::assertSame('🇳🇱', CountryName::Netherlands->getFlagEmoji());
     }

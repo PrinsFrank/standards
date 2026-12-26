@@ -8,6 +8,7 @@ use PrinsFrank\Standards\Country\Groups\GroupInterface;
 use PrinsFrank\Standards\Country\Subdivision\CountrySubdivision;
 use PrinsFrank\Standards\CountryCallingCode\CountryCallingCode;
 use PrinsFrank\Standards\Currency\CurrencyAlpha3;
+use PrinsFrank\Standards\FloorNumberingScheme\FloorNumberingScheme;
 use PrinsFrank\Standards\InternationalCallPrefix\InternationalCallPrefix;
 use PrinsFrank\Standards\InvalidArgumentException;
 use PrinsFrank\Standards\Language\LanguageAlpha2;
@@ -337,6 +338,11 @@ enum CountryNumeric: string {
 
     public function getInternationalCallPrefix(): InternationalCallPrefix {
         return InternationalCallPrefix::forCountry($this);
+    }
+
+    /** @return list<FloorNumberingScheme> */
+    public function getFloorNumberingSchemes(): array {
+        return FloorNumberingScheme::forCountry($this);
     }
 
     /**
