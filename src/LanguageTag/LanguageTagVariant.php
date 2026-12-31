@@ -74,6 +74,7 @@ enum LanguageTagVariant: string {
     case Nicard = 'nicard';
     case Norwegian_in_Hognorsk_High_Norwegian_orthography = 'hognorsk';
     case Occitan_variants_of_the_Croissant_area = 'creiss';
+    case Ocher_Platt = 'oecher';
     case Orthographic_formulation_of_1943_Official_in_Brazil = 'abl1943';
     case Ostgronlandsk = 'tunumiit';
     case Oxford_English_Dictionary_spelling = 'oxendict';
