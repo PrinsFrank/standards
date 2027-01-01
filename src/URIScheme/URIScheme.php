@@ -415,6 +415,12 @@ enum URIScheme: string {
     case h323 = 'h323';
 
     #[Status(URISchemeStatus::Provisional)]
+    case h3io = 'h3io';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case h3os = 'h3os';
+
+    #[Status(URISchemeStatus::Provisional)]
     case haie = 'haie';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -1027,6 +1033,9 @@ enum URIScheme: string {
     case quic_transport = 'quic-transport';
 
     #[Status(URISchemeStatus::Provisional)]
+    case r18 = 'r18';
+
+    #[Status(URISchemeStatus::Provisional)]
     case redis = 'redis';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -1191,6 +1200,9 @@ enum URIScheme: string {
     #[Status(URISchemeStatus::Provisional)]
     case swidpath = 'swidpath';
 
+    #[Status(URISchemeStatus::Provisional)]
+    case t21 = 't21';
+
     #[Status(URISchemeStatus::Permanent)]
     case tag = 'tag';
 
@@ -1259,6 +1271,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Permanent)]
     case tv = 'tv';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case u16 = 'u16';
 
     #[Status(URISchemeStatus::Provisional)]
     case udp = 'udp';
