@@ -238,6 +238,9 @@ enum URIScheme: string {
     case dav = 'dav';
 
     #[Status(URISchemeStatus::Provisional)]
+    case dei = 'dei';
+
+    #[Status(URISchemeStatus::Provisional)]
     case dhttp = 'dhttp';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -362,6 +365,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Permanent)]
     case ftp = 'ftp';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case ftps = 'ftps';
 
     #[Status(URISchemeStatus::Provisional)]
     case fuchsia_pkg = 'fuchsia-pkg';
@@ -1009,6 +1015,9 @@ enum URIScheme: string {
     case pwid = 'pwid';
 
     #[Status(URISchemeStatus::Provisional)]
+    case py3s = 'py3s';
+
+    #[Status(URISchemeStatus::Provisional)]
     case qb = 'qb';
 
     #[Status(URISchemeStatus::Provisional)]
@@ -1184,6 +1193,9 @@ enum URIScheme: string {
 
     #[Status(URISchemeStatus::Permanent)]
     case tag = 'tag';
+
+    #[Status(URISchemeStatus::Provisional)]
+    case tai = 'tai';
 
     #[Status(URISchemeStatus::Provisional)]
     case taler = 'taler';
